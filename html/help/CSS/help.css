@@ -1,0 +1,82 @@
+body {
+  background-color: #F2F2F7;
+  font-family: 'Poppins', sans-serif;
+  color: #222222;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #1E2A78;
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Верхня панель */
+.blok {
+  background-color: #1A237E;
+  width: 100%;
+  min-height: 80px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 10px 0;
+}
+
+/* Контейнер всередині верхньої панелі */
+.container {
+  display: flex;
+  justify-content: space-between; /* Іконки ліворуч, логотип і TRON праворуч */
+  align-items: center;
+  padding: 0 40px;
+}
+
+/* === ІКОНИ ЗЛІВА === */
+.left-icons {
+  display: flex;
+  align-items: right;
+  margin-top: -30px;
+  margin-left: 900px;
+  gap: 15px;
+}
+
+/* === ЛОГО ТА ТЕКСТ СПРАВА === */
+.right-side {
+  display: flex;
+  align-items: left;
+  gap: 20px;
+}
+
+.tron img {
+  height: 80px;
+  border-radius: 50%;
+}
+
+/* === ІКОНИ === */
+.inf, .inf2, .inf3, .inf4 {
+  background-color: #FF7F11;
+  width: 80px;
+  height: 60px;
+  text-align: center;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s, background-color 0.4s, border-radius 0.4s;
+  cursor: pointer;
+  list-style: none;
+}
+
+.inf:hover, .inf2:hover, .inf3:hover, .inf4:hover {
+  border-radius: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  background-color: #00B0FF;
+  transform: translateY(-4px);
+}
+.help-box{
+    background-color: #f3d78f;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    text-align: left;
+}
